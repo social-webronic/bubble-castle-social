@@ -1,2 +1,32 @@
-# bubble-castle-social
-Bubble Castle social media posts, reels and assets. Served via GitHub Pages for Make.com auto-posting.
+# Bubble Castle Social
+
+Posts, reels and assets for **Bubble Castle**, a mobile game by Webronic. Files here are served through GitHub Pages so Make.com can download them and post to Instagram, Facebook, YouTube and LinkedIn.
+
+## Folder rule
+
+Every post or reel gets its own folder, named **Date - Name**:
+
+```
+Dec 21, 2026 - Promo
+Dec 24, 2026 - Christmas Reel
+```
+
+- **Date**: `Mon DD, YYYY`, with a three-letter month (Jan, Feb, Mar ... Dec).
+- **Name**: a short title for the post.
+
+## File names inside a folder
+
+```
+BubbleCastle_<Platform>_<Format>_<YYYY-MM-DD>_<Title>.<ext>
+BubbleCastle_Instagram_Reel_2026-12-21_Promo.mp4
+```
+
+## Public link for the Social Calendar
+
+In the link used in the calendar's Media Link(s) column, write each space as `%20`:
+
+```
+https://social-webronic.github.io/bubble-castle-social/Dec%2021,%202026%20-%20Promo/BubbleCastle_Instagram_Reel_2026-12-21_Promo.mp4
+```
+
+> This repository is **public**. Do not store passwords, keys or private files here.
