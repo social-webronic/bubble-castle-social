@@ -25,9 +25,20 @@ BubbleCastle_ALL_Reel_2026-12-21_Promo.mp4
 - **Format**: `Reel`, `Post`, `Carousel` (+ `_01`, `_02` ...), `Story`, `Cover`.
 - No spaces in file names.
 
-## Public link for the Social Calendar
+## File rules
 
-In the link used in the calendar's Media Link(s) column, write each space as `%20`:
+- **Images are `.jpg`** (Instagram only accepts JPEG). Reels are `.mp4`.
+- **Carousels**: 2 to 10 images. LinkedIn carousels are posted by hand.
+
+## Social Calendar link
+
+In the calendar's **Media File(s)** column (I), write `Folder/File` exactly as it is in this repo, spaces included. Separate carousel files with `|` (no spaces around it):
+
+```
+Dec 21, 2026 - Promo/BubbleCastle_ALL_Reel_2026-12-21_Promo.mp4
+```
+
+The sheet builds the public link in **Media Link(s)** (J) and writes each space as `%20`:
 
 ```
 https://social-webronic.github.io/bubble-castle-social/Dec%2021,%202026%20-%20Promo/BubbleCastle_ALL_Reel_2026-12-21_Promo.mp4
