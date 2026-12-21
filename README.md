@@ -12,21 +12,25 @@ Dec 24, 2026 - Christmas Reel
 ```
 
 - **Date**: `Mon DD, YYYY`, with a three-letter month (Jan, Feb, Mar ... Dec).
-- **Name**: a short title for the post.
+- **Name**: a short title for the post. Avoid # ? % & in it.
 
 ## File names inside a folder
 
 ```
 BubbleCastle_<Platform>_<Format>_<YYYY-MM-DD>_<Title>.<ext>
-BubbleCastle_Instagram_Reel_2026-12-21_Promo.mp4
+BubbleCastle_ALL_Reel_2026-12-21_Promo.mp4
 ```
+
+- **Platform**: `ALL` when one file goes everywhere; `IG`, `FB`, `YT` or `LI` for a platform-only cut.
+- **Format**: `Reel`, `Post`, `Carousel` (+ `_01`, `_02` ...), `Story`, `Cover`.
+- No spaces in file names.
 
 ## Public link for the Social Calendar
 
 In the link used in the calendar's Media Link(s) column, write each space as `%20`:
 
 ```
-https://social-webronic.github.io/bubble-castle-social/Dec%2021,%202026%20-%20Promo/BubbleCastle_Instagram_Reel_2026-12-21_Promo.mp4
+https://social-webronic.github.io/bubble-castle-social/Dec%2021,%202026%20-%20Promo/BubbleCastle_ALL_Reel_2026-12-21_Promo.mp4
 ```
 
 > This repository is **public**. Do not store passwords, keys or private files here.
